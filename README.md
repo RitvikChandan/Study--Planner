@@ -35,3 +35,11 @@ Type weights: exam 1.5, project 1.3, assignment 1.2, revision 1.0. HIGH >= 8, ME
 | Functions, arguments, scope, lambda (CO3) | every module; lambda used as sort key |
 | Modules and libraries: datetime, csv, matplotlib (CO3, permitted by the project instructions) | deadlines and dates; CSV storage; progress chart |
 | File handling and exception handling (CO3) | storage.py (read / write / append, FileNotFoundError, ValueError) |
+
+
+Collabraters-  
+ritvik chandan - s26cseu0133
+mayank yadav - s26cseu0147
+praneel singh - s26cseu0149
+devik garg - s26cseu0134
+abhijeet saxena - s26cseu0148
