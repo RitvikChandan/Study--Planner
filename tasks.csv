@@ -1,0 +1,7 @@
+id,subject,title,type,deadline,difficulty,est_hours,hours_done,status
+1,Maths,Calculus mid-sem exam,exam,2026-10-12,5,10.0,4.0,pending
+2,Physics,Lab report 3,assignment,2026-10-09,3,4.0,1.0,pending
+3,Programming,Python mini project,project,2026-11-30,4,25.0,6.0,pending
+4,English,Essay draft,assignment,2026-10-15,2,3.0,0.0,pending
+5,Chemistry,Organic revision,revision,2026-10-20,4,8.0,2.0,pending
+6,Maths,Linear algebra quiz,exam,2026-10-08,3,3.0,3.0,done
